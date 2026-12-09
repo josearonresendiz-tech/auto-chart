@@ -1,0 +1,7 @@
+mp3chart - charts de guitarra y bajo para Guitar Hero 3 (con Onyx)
+
+Consulta la documentación del proyecto y abre 0-Abrir-Studio.bat para usar el editor Studio, o 1-Abrir-ventana-simple.bat para la versión sencilla.
+
+Requisitos opcionales de la herramienta Python: Python 3.9+, numpy, scipy y ffmpeg. Para separar guitarra y bajo con IA instala Demucs y abre 4-Separador-IA.bat.
+
+El resultado es automático y debe revisarse en el editor antes de exportarlo a Onyx. Los archivos de audio se procesan localmente.
